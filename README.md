@@ -1,6 +1,6 @@
 # GeeksforGeeks Solutions
 
-> 📊 **Stats:** 662 solved | 64% acceptance rate
+> 📊 **Stats:** 663 solved | 64% acceptance rate
 
 Daily practice solutions in Python.
 
@@ -15,6 +15,6 @@ Daily practice solutions in Python.
 | Difficulty | Solved |
 |------------|--------|
 | 🟢 Easy | 78 |
-| 🟡 Medium | 41 |
+| 🟡 Medium | 42 |
 | 🔴 Hard | 1 |
-| **Total** | **120** |
+| **Total** | **121** |
